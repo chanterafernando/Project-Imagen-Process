@@ -1,0 +1,6 @@
+﻿esquema,AUC_PR,F1,sens_topk,ganancia_azar,eventos
+0. Aleatoria 70/30 (solo referencia),0.001,0.0,0.0,0.0,2
+"1. Temporal (entrenar antes, probar después)",0.0,0.0,0.0,0.0,4
+2. Espacial (dejar bloques de celdas fuera),0.001,,0.222,2.222,9
+3. Por eventos (se retiene cada mes con evento),,,0.438,4.375,48
+"4. Retrospectiva (hindcast, años de prueba)",0.0,,0.25,2.5,4

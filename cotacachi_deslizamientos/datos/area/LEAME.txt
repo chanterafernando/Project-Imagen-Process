@@ -1,0 +1,13 @@
+Polígono del área de estudio: cantón Cotacachi (provincia de Imbabura, Ecuador).
+
+Cotacachi.shp (+ .shx .dbf .prj .cpg)   límite cantonal, WGS84 (EPSG:4326), ~1 687 km2
+Cotacachi.geojson                       el mismo polígono en GeoJSON
+Cotacachi_para_EarthEngine.zip          el shapefile comprimido, listo para subirlo como asset (opcional)
+Parroquias_Cotacachi.geojson            las 9 parroquias, recortadas al cantón (solo para rotular los mapas)
+
+Fuentes:
+  * Cantón: INEC / OCHA ROLAC, distribuido por geoBoundaries (gbOpen ECU ADM2), licencia CC BY 3.0 IGO.
+  * Parroquias: INEC 2015 (paquete ec-atlas), versión simplificada: sus bordes internos son aproximados.
+Si su institución tiene un límite oficial más reciente, reemplace estos archivos con el mismo nombre.
+Sudamerica_NaturalEarth.geojson         países de Sudamérica (solo para el mapa de ubicación del artículo)
+  * Fuente: Natural Earth 1:110m (dominio público), copia incluida en geopandas 0.14.

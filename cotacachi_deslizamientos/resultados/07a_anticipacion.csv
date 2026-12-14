@@ -1,0 +1,4 @@
+﻿horizonte_meses,eventos,AUC_PR,sens_topk,ganancia_azar
+1,4,0.0,0.0,0.0
+2,4,0.001,0.25,2.5
+3,4,0.001,0.5,5.0

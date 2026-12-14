@@ -1,0 +1,18 @@
+# Dependencias del demo (Python 3.10 o superior)
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+scikit-learn>=1.4        # Random Forest con valores faltantes (NaN) desde la versión 1.4
+matplotlib>=3.7
+ipykernel>=6.0
+ipython>=8.0
+nbformat>=5.9
+# Solo para el modo real (Earth Engine y el script 01 del área):
+earthengine-api>=1.0
+geopandas>=0.14
+shapely>=2.0
+# Opcional: gráfico de importancia SHAP (paso 4)
+# shap>=0.44
+# Opcional: acercamientos con imagen satelital de alta resolución (paso 9)
+contextily>=1.4
+requests>=2.28

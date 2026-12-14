@@ -1,0 +1,10 @@
+1) Inventario de deslizamientos (lo necesita el mapa de calor, paso 1b, y el modelo):
+   eventos.csv   columnas  fecha (AAAA-MM-DD), lon, lat   (una fila por deslizamiento, coordenadas WGS84)
+   Ya existe una plantilla vacía: llénela o reemplácela. Puede tener columnas extra (por ejemplo, tipo o fuente).
+   Si descarga un inventario (NASA COOLR: landslides.nasa.gov -> Landslide Viewer -> descargar CSV), conviértalo con
+       python 00_preparar_eventos.py  archivo_descargado.csv
+   Fuentes posibles: NASA COOLR / Global Landslide Catalog, la Secretaría de Gestión de Riesgos (SNGRE),
+   el GAD de Cotacachi, o su propio mapeo con imágenes.
+
+2) Lo que exporta 02_ee_exportar_panel.py desde Google Drive (carpeta EarthEngine):
+   panel_celdas_2019.csv ... panel_celdas_2026.csv, estaticas_celdas.csv y malla_celdas.geojson

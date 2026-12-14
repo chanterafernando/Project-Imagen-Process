@@ -1,0 +1,10 @@
+﻿conjunto,n_variables,AUC_PR,F1,sens_topk,ganancia_azar,AUC_PR_sd,F1_sd,dif_AUC_PR_vs_tres
+NDVI solo,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+NDVI + NDMI,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+"Tres índices (NDVI, NDMI, BSI)",12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Tres + relieve,14.0,0.0,0.0,0.167,1.667,0.0,0.0,0.0
+Tres + lluvia,14.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Tres + radar,14.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Tres + complementarias,18.0,0.0,0.0,0.083,0.833,0.0,0.0,0.0
+Tres + compl. + MSAVI y GVMI,26.0,0.0,0.0,0.167,1.667,0.001,0.0,0.0
+Tres + compl. + lluvia 30 d,19.0,0.0,0.0,0.167,1.667,0.0,0.0,0.0

@@ -1,0 +1,16 @@
+ÁREA DE ESTUDIO: CANTÓN COTACACHI (provincia de Imbabura, Ecuador)
+
+Superficie (proyección EPSG:32617) : 1,687.1 km2
+Perímetro                                 : 282.7 km
+Extensión  longitud -79.0169 a -78.2150 | latitud 0.2034 a 0.5872
+Centroide  longitud -78.5837 | latitud 0.3571
+Vértices del contorno                     : 6,719
+
+Con celdas de 1000 m el cantón se divide en unas 1,687 celdas.
+Con celdas de 100 m serían unas 168,713: demasiado para Earth Engine con 93 meses y las 10 bandas del panel.
+Cada celda de 1000 m tiene 2,500 píxeles de 20 m, suficientes para una mediana mensual estable.
+
+Por qué importa para el proyecto:
+  * El cantón va de la zona andina (volcán Cotacachi) hacia Intag y el Chocó: mucho gradiente de altitud y clima.
+  * La nubosidad es alta y reduce las imágenes útiles, sobre todo en la temporada lluviosa (octubre a mayo).
+  * Por eso los índices se analizan como anomalías respecto al mes del año y por celda, no como promedios del cantón.
